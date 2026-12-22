@@ -1,0 +1,8 @@
+gcc -o ejecutable *.c -DN=3
+Compila con ejemplo de tabla 3x3
+
+gcc -o ejecutable *.c -DN=7
+Compila con ejemplo de tabla 7x7
+
+
+Las tablas están prehechas sacadas de los ejemplos que dio la profesora
