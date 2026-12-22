@@ -2,7 +2,9 @@
 
 Asigna N actividades a N creadores maximizando el beneficio total.
 Compara vuelta atrás con ramificación y poda.
-Práctica de Algoritmos y Estructuras de Datos (USC).
+Práctica de Algoritmos
+
+Las tablas están prehechas sacadas de los ejemplos que dio la profesora
 
 ## Compilar y ejecutar
 
